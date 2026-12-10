@@ -1,3 +1,3 @@
-# Template Mod
+# Show Tags
 
-Edit about.md to change this
+Show RobTop's tags on editor inputs
